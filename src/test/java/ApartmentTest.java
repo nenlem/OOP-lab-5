@@ -118,6 +118,4 @@ class ApartmentTest {
                 () -> apartment.findByRadiationRange(-1.0, 5.0)
         );
     }
-} {
-    
 }
