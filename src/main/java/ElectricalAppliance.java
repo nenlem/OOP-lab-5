@@ -2,28 +2,6 @@
  * Абстрактний базовий клас, що описує загальний електроприлад.
  */
 abstract class ElectricalAppliance implements Comparable<ElectricalAppliance> {
-    
-    // --- Вкладені класи виключень ---
-
-    /**
-     * Базовий вкладений клас для виключень, пов'язаних з приладами.
-     */
-    public static class ApplianceException extends Exception {
-        public ApplianceException(String message) {
-            super(message);
-        }
-    }
-
-    /**
-     * Вкладене виключення для некоректних параметрів пошуку.
-     */
-    public static class InvalidSearchParametersException extends ApplianceException {
-        public InvalidSearchParametersException(String message) {
-            super(message);
-        }
-    }
-
-    // --- Основні поля та методи приладу ---
 
     private String name;
     private double power; 
@@ -44,7 +22,7 @@ abstract class ElectricalAppliance implements Comparable<ElectricalAppliance> {
 
     public void plugIn() {
         this.isPluggedIn = true;
-        System.out.println(name + " увімкнено в розетку.");
+        System.out.println(name + " увiмкнено в розетку.");
     }
 
     public void unplug() {
@@ -59,7 +37,7 @@ abstract class ElectricalAppliance implements Comparable<ElectricalAppliance> {
 
     @Override
     public String toString() {
-        return String.format("%s [Потужність: %.2f Вт, Випромінювання: %.2f, Увімкнено: %b]", 
+        return String.format("%s [Потужнiсть: %.2f Вт, Випромiнювання: %.2f, Увiмкнено: %b]", 
                              name, power, emRadiation, isPluggedIn);
     }
 }

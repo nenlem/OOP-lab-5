@@ -55,7 +55,7 @@ class Apartment {
      */
     public void sortAppliancesByPower() {
         Collections.sort(appliances);
-        System.out.println("Прилади відсортовано за потужністю.");
+        System.out.println("Прилади вiдсортовано за потужнiстю.");
     }
 
     /**
@@ -67,7 +67,7 @@ class Apartment {
      */
     public List<ElectricalAppliance> findByRadiationRange(double min, double max) throws InvalidSearchParametersException {
         if (min < 0 || max < 0 || min > max) {
-            throw new InvalidSearchParametersException("Некоректно заданий діапазон: [" + min + " - " + max + "]");
+            throw new InvalidSearchParametersException("Некоректно заданий дiапазон: [" + min + " - " + max + "]");
         }
 
         List<ElectricalAppliance> result = new ArrayList<>();

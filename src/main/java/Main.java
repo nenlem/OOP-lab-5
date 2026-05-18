@@ -5,36 +5,36 @@ public class Main {
         Apartment myApartment = new Apartment();
 
         // Ініціалізація та додавання приладів
-        myApartment.addAppliance(new KitchenAppliance("Мікрохвильова піч", 1200.0, 4.5));
+        myApartment.addAppliance(new KitchenAppliance("Мiкрохвильова пiч", 1200.0, 4.5));
         myApartment.addAppliance(new KitchenAppliance("Холодильник", 300.0, 1.2));
-        myApartment.addAppliance(new EntertainmentAppliance("Телевізор", 150.0, 2.5));
+        myApartment.addAppliance(new EntertainmentAppliance("Телевiзор", 150.0, 2.5));
         myApartment.addAppliance(new CleaningAppliance("Пилосос", 2000.0, 3.8));
 
-        System.out.println("Список приладів у квартирі");
+        System.out.println("Список приладiв у квартирi");
         myApartment.showAllAppliances();
 
-        System.out.println("\nУвімкнення приладів");
+        System.out.println("\nУвiмкнення приладiв");
         // Увімкнути деякі електроприлади в розетку
         myApartment.plugInByName("Холодильник");
-        myApartment.plugInByName("Телевізор");
+        myApartment.plugInByName("Телевiзор");
 
         // Підрахувати споживану потужність
-        System.out.println("\nСумарна споживана потужність увімкнених приладів: " 
+        System.out.println("\nСумарна споживана потужнiсть увiмкнених приладiв: " 
                            + myApartment.calculateTotalPower() + " Вт");
 
-        System.out.println("\nСортування приладів за потужністю");
+        System.out.println("\nСортування приладiв за потужнiстю");
         myApartment.sortAppliancesByPower();
         myApartment.showAllAppliances();
 
-        System.out.println("\nПошук за електромагнітним випромінюванням");
+        System.out.println("\nПошук за електромагнiтним випромiнюванням");
         try {
             double searchMin = 2.0;
             double searchMax = 4.0;
-            System.out.println("Шукаємо прилади в діапазоні випромінювання [" + searchMin + " - " + searchMax + "]");
+            System.out.println("Шукаємо прилади в дiапазонi випромiнювання [" + searchMin + " - " + searchMax + "]");
             
             List<ElectricalAppliance> found = myApartment.findByRadiationRange(searchMin, searchMax);
             if (found.isEmpty()) {
-                System.out.println("Приладів у цьому діапазоні не знайдено.");
+                System.out.println("Приладiв у цьому дiапазонi не знайдено.");
             } else {
                 for (ElectricalAppliance app : found) {
                     System.out.println("Знайдено: " + app);
